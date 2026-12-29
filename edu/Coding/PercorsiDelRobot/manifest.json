@@ -1,0 +1,7 @@
+{
+    "versione": 1,
+    "id": "sarduBlockRobotPath",
+    "serviceKey": "robotPath",
+    "order": 20,
+    "catalogOrder": 20
+}

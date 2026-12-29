@@ -1,0 +1,8 @@
+{
+    "versione": 1,
+    "id": "sarduBlockGeometricDrawing",
+    "serviceKey": "geometricDrawing",
+    "order": 31,
+    "catalogOrder": 31,
+    "requiresExtensions": ["pen"]
+}

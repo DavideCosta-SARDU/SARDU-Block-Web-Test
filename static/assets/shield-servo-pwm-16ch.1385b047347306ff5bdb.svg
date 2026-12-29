@@ -1,0 +1,366 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="179" height="140" viewBox="0 0 179 140">
+<defs>
+  <linearGradient id="mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9ebed"/><stop offset=".55" stop-color="#c4c8cc"/><stop offset="1" stop-color="#a3a8ad"/></linearGradient>
+  <linearGradient id="mtv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eceef0"/><stop offset="1" stop-color="#a9aeb3"/></linearGradient>
+  <linearGradient id="blk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2e2e"/><stop offset="1" stop-color="#121212"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c766"/><stop offset="1" stop-color="#c8923a"/></linearGradient>
+  <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6efe2"/><stop offset="1" stop-color="#ddd2bd"/></linearGradient>
+  <radialGradient id="cap" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f4f5f6"/><stop offset="1" stop-color="#a7adb2"/></radialGradient>
+  <radialGradient id="btn" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#fbf6e6"/><stop offset="1" stop-color="#d8cfb3"/></radialGradient>
+  <radialGradient id="sld" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f2f3f4"/><stop offset=".6" stop-color="#c2c6ca"/><stop offset="1" stop-color="#8f959b"/></radialGradient>
+</defs>
+<g transform="translate(2.07,2.00) scale(2.5497)">
+<path fill-rule="evenodd" d="M0.8,0 H65.6 L66.04,0.45 V10.6 L68.58,13.1 V51.4 L66.75,53.34 H0.8 Q0,53.34 0,52.54 V0.8 Q0,0 0.8,0 Z M13.64,2.54 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M64.44,17.78 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M64.44,45.72 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M12.37,50.80 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z " fill="#1d3f8f" stroke="#132c68" stroke-width="0.15"/>
+<g fill="none" stroke="#2a55aa" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round" opacity=".9"><path d="M10,30 H14"/><path d="M20,22 H27"/><path d="M33,22 V27"/><path d="M30,30 H45 L48,27"/><path d="M45,27 H57"/><path d="M8,40 H12"/><path d="M40,40 V44"/><path d="M58,32 V40 L60,42"/><path d="M55,20 L60,16 H64"/></g>
+<circle cx="18.80" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="18.80" cy="2.10" r="0.38" fill="#111"/>
+<rect x="18.05" y="4.95" width="1.50" height="1.50" fill="url(#gold)"/><circle cx="18.80" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="21.34" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="21.34" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="21.34" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="21.34" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="23.88" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="23.88" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="23.88" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="23.88" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="26.42" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="26.42" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="26.42" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="26.42" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="28.96" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="28.96" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="28.96" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="28.96" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="31.50" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="31.50" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="31.50" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="31.50" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="34.04" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="34.04" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="34.04" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="34.04" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="36.58" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="36.58" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="36.58" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="36.58" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="39.12" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="39.12" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="39.12" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="39.12" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="41.66" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="41.66" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="41.66" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="41.66" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="45.72" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="45.72" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="45.72" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="45.72" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="48.26" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="48.26" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="48.26" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="48.26" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="50.80" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="50.80" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="50.80" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="50.80" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="53.34" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="53.34" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="53.34" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="53.34" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="55.88" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="55.88" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="55.88" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="55.88" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="58.42" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="58.42" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="58.42" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="58.42" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="60.96" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="60.96" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="60.96" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="60.96" cy="5.70" r="0.38" fill="#111"/>
+<circle cx="63.50" cy="2.10" r="0.75" fill="url(#gold)"/><circle cx="63.50" cy="2.10" r="0.38" fill="#111"/>
+<circle cx="63.50" cy="5.70" r="0.75" fill="url(#gold)"/><circle cx="63.50" cy="5.70" r="0.38" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="18.80" y="4.30" text-anchor="middle">SCL</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="23.88" y="4.30" text-anchor="middle">ARef</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="28.96" y="4.30" text-anchor="middle">13</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="31.50" y="4.30" text-anchor="middle">12</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="34.04" y="4.30" text-anchor="middle">11</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="36.58" y="4.30" text-anchor="middle">10</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="39.12" y="4.30" text-anchor="middle">9</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="41.66" y="4.30" text-anchor="middle">8</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="45.72" y="4.30" text-anchor="middle">7</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="48.26" y="4.30" text-anchor="middle">6</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="50.80" y="4.30" text-anchor="middle">5</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="53.34" y="4.30" text-anchor="middle">4</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="55.88" y="4.30" text-anchor="middle">3</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="58.42" y="4.30" text-anchor="middle">2</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="60.96" y="4.30" text-anchor="middle">1</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="63.50" y="4.30" text-anchor="middle">0</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="21.34" y="0.90" text-anchor="middle">SDA</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="26.42" y="0.90" text-anchor="middle">Gnd</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="35.31" y="0.90" text-anchor="middle">Digital I/O</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="57.15" y="0.90" text-anchor="middle">Digital I/O</text>
+<circle cx="12.17" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="12.17" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="14.88" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="14.88" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="17.60" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="17.60" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="20.32" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="20.32" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="23.03" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="23.03" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="25.75" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="25.75" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="28.47" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="28.47" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="31.18" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="31.18" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="33.90" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="33.90" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="36.62" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="36.62" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="39.33" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="39.33" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="42.05" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="42.05" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="44.77" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="44.77" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="47.48" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="47.48" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="50.20" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="50.20" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="52.92" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="52.92" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="55.63" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="55.63" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="58.35" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="58.35" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="61.07" cy="9.33" r="0.72" fill="url(#gold)"/><circle cx="61.07" cy="9.33" r="0.36" fill="#111"/>
+<circle cx="12.17" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="12.17" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="14.88" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="14.88" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="17.60" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="17.60" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="20.32" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="20.32" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="23.03" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="23.03" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="25.75" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="25.75" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="28.47" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="28.47" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="31.18" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="31.18" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="33.90" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="33.90" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="36.62" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="36.62" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="39.33" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="39.33" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="42.05" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="42.05" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="44.77" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="44.77" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="47.48" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="47.48" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="50.20" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="50.20" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="52.92" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="52.92" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="55.63" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="55.63" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="58.35" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="58.35" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="61.07" cy="11.91" r="0.72" fill="url(#gold)"/><circle cx="61.07" cy="11.91" r="0.36" fill="#111"/>
+<circle cx="12.17" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="12.17" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="14.88" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="14.88" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="17.60" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="17.60" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="20.32" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="20.32" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="23.03" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="23.03" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="25.75" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="25.75" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="28.47" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="28.47" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="31.18" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="31.18" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="33.90" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="33.90" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="36.62" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="36.62" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="39.33" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="39.33" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="42.05" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="42.05" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="44.77" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="44.77" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="47.48" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="47.48" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="50.20" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="50.20" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="52.92" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="52.92" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="55.63" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="55.63" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="58.35" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="58.35" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="61.07" cy="14.48" r="0.72" fill="url(#gold)"/><circle cx="61.07" cy="14.48" r="0.36" fill="#111"/>
+<circle cx="12.17" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="12.17" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="14.88" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="14.88" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="17.60" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="17.60" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="20.32" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="20.32" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="23.03" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="23.03" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="25.75" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="25.75" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="28.47" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="28.47" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="31.18" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="31.18" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="33.90" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="33.90" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="36.62" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="36.62" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="39.33" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="39.33" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="42.05" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="42.05" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="44.77" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="44.77" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="47.48" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="47.48" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="50.20" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="50.20" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="52.92" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="52.92" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="55.63" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="55.63" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="58.35" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="58.35" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="61.07" cy="17.05" r="0.72" fill="url(#gold)"/><circle cx="61.07" cy="17.05" r="0.36" fill="#111"/>
+<circle cx="12.17" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="12.17" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="14.88" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="14.88" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="17.60" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="17.60" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="20.32" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="20.32" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="23.03" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="23.03" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="25.75" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="25.75" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="28.47" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="28.47" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="31.18" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="31.18" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="33.90" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="33.90" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="36.62" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="36.62" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="39.33" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="39.33" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="42.05" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="42.05" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="44.77" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="44.77" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="47.48" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="47.48" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="50.20" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="50.20" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="52.92" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="52.92" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="55.63" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="55.63" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="58.35" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="58.35" cy="19.62" r="0.36" fill="#111"/>
+<circle cx="61.07" cy="19.62" r="0.72" fill="url(#gold)"/><circle cx="61.07" cy="19.62" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.45" fill="#eef3f2" transform="translate(1.06,9.33) rotate(-90)" text-anchor="middle">16 x 12-bit PWM</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.45" fill="#eef3f2" transform="translate(3.56,9.33) rotate(-90)" text-anchor="middle">&amp; Servo Shield</text>
+<rect x="1.33" y="24.33" width="5.00" height="7.22" fill="none" stroke="#eef3f2" stroke-width="0.18"/>
+<circle cx="3.72" cy="25.89" r="1.10" fill="url(#gold)"/><circle cx="3.72" cy="25.89" r="0.55" fill="#111"/>
+<circle cx="3.72" cy="29.33" r="1.10" fill="url(#gold)"/><circle cx="3.72" cy="29.33" r="0.55" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" transform="translate(8.12,25.89) rotate(-90)" text-anchor="middle">GND</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" transform="translate(8.12,29.33) rotate(-90)" text-anchor="middle">V+</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="0.70" y="32.39" text-anchor="start">5-6V Servo</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="0.70" y="34.06" text-anchor="start">or LED Power</text>
+<rect x="9.11" y="21.56" width="5.56" height="1.67" fill="url(#mtv)"/>
+<rect x="9.11" y="23.22" width="5.56" height="5.83" fill="url(#blk)"/>
+<rect x="10.10" y="29.08" width="0.8" height="1.4" fill="#cdd1d4"/>
+<rect x="12.88" y="29.08" width="0.8" height="1.4" fill="#cdd1d4"/>
+<circle cx="19.94" cy="26.28" r="4.4" fill="none" stroke="#eef3f2" stroke-width="0.18"/>
+<circle cx="18.56" cy="26.44" r="0.80" fill="url(#gold)"/><circle cx="18.56" cy="26.44" r="0.40" fill="#111"/>
+<circle cx="22.17" cy="26.44" r="0.80" fill="url(#gold)"/><circle cx="22.17" cy="26.44" r="0.40" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.4" fill="#eef3f2" x="17.17" y="28.50" text-anchor="middle">C2</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="17.17" y="25.17" text-anchor="middle">+</text>
+<rect x="25.81" y="26.54" width="1.60" height="0.80" fill="#f3e3b0"/><rect x="25.81" y="26.54" width="0.35" height="0.80" fill="#cdd1d4"/><rect x="27.06" y="26.54" width="0.35" height="0.80" fill="#cdd1d4"/><rect x="26.39" y="26.72" width="0.44" height="0.44" fill="#f0b43c" opacity=".85"/>
+<rect x="30.73" y="24.26" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="24.26" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="25.00" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="25.00" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="25.74" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="25.74" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="26.49" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="26.49" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="27.23" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="27.23" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="27.98" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="27.98" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="28.72" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="28.72" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="29.47" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="29.47" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="30.21" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="30.21" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="30.96" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="30.96" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="31.70" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="31.70" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="32.44" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="32.44" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="33.19" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="33.19" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="30.73" y="33.93" width="0.6" height="0.2" fill="#cdd1d4"/><rect x="36.89" y="33.93" width="0.6" height="0.2" fill="#cdd1d4"/>
+<rect x="31.33" y="24.06" width="5.56" height="10.28" fill="url(#blk)"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.35" fill="#eef3f2" x="37.17" y="22.94" text-anchor="middle">I2C Address</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.05" fill="#eef3f2" x="37.17" y="24.22" text-anchor="middle">(Open=0/Closed=1)</text>
+<rect x="42.28" y="21.84" width="2.0" height="2.2" fill="none" stroke="#eef3f2" stroke-width="0.12"/><rect x="42.48" y="22.04" width="1.6" height="0.75" fill="url(#gold)"/><rect x="42.48" y="23.09" width="1.6" height="0.75" fill="url(#gold)"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.0" fill="#eef3f2" x="43.28" y="26.00" text-anchor="middle">A5</text>
+<rect x="44.83" y="21.84" width="2.0" height="2.2" fill="none" stroke="#eef3f2" stroke-width="0.12"/><rect x="45.03" y="22.04" width="1.6" height="0.75" fill="url(#gold)"/><rect x="45.03" y="23.09" width="1.6" height="0.75" fill="url(#gold)"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.0" fill="#eef3f2" x="45.83" y="26.00" text-anchor="middle">A4</text>
+<rect x="47.39" y="21.84" width="2.0" height="2.2" fill="none" stroke="#eef3f2" stroke-width="0.12"/><rect x="47.59" y="22.04" width="1.6" height="0.75" fill="url(#gold)"/><rect x="47.59" y="23.09" width="1.6" height="0.75" fill="url(#gold)"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.0" fill="#eef3f2" x="48.39" y="26.00" text-anchor="middle">A3</text>
+<rect x="49.94" y="21.84" width="2.0" height="2.2" fill="none" stroke="#eef3f2" stroke-width="0.12"/><rect x="50.14" y="22.04" width="1.6" height="0.75" fill="url(#gold)"/><rect x="50.14" y="23.09" width="1.6" height="0.75" fill="url(#gold)"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.0" fill="#eef3f2" x="50.94" y="26.00" text-anchor="middle">A2</text>
+<rect x="52.50" y="21.84" width="2.0" height="2.2" fill="none" stroke="#eef3f2" stroke-width="0.12"/><rect x="52.70" y="22.04" width="1.6" height="0.75" fill="url(#gold)"/><rect x="52.70" y="23.09" width="1.6" height="0.75" fill="url(#gold)"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.0" fill="#eef3f2" x="53.50" y="26.00" text-anchor="middle">A1</text>
+<rect x="55.06" y="21.84" width="2.0" height="2.2" fill="none" stroke="#eef3f2" stroke-width="0.12"/><rect x="55.26" y="22.04" width="1.6" height="0.75" fill="url(#gold)"/><rect x="55.26" y="23.09" width="1.6" height="0.75" fill="url(#gold)"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.0" fill="#eef3f2" x="56.06" y="26.00" text-anchor="middle">A0</text>
+<rect x="16.05" y="32.42" width="2.24" height="1.05" fill="#1d1d1d"/><rect x="16.13" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="16.13" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="16.69" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="16.69" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="17.25" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="17.25" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="17.81" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="17.81" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/>
+<rect x="26.60" y="32.42" width="2.24" height="1.05" fill="#1d1d1d"/><rect x="26.68" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="26.68" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="27.24" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="27.24" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="27.80" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="27.80" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="28.36" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="28.36" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/>
+<rect x="41.88" y="33.25" width="2.24" height="1.05" fill="#1d1d1d"/><rect x="41.96" y="32.85" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="41.96" y="34.25" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="42.52" y="32.85" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="42.52" y="34.25" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="43.08" y="32.85" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="43.08" y="34.25" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="43.64" y="32.85" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="43.64" y="34.25" width="0.4" height="0.45" fill="#cdd1d4"/>
+<rect x="54.66" y="32.42" width="2.24" height="1.05" fill="#1d1d1d"/><rect x="54.74" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="54.74" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="55.30" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="55.30" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="55.86" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="55.86" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="56.42" y="32.02" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="56.42" y="33.42" width="0.4" height="0.45" fill="#cdd1d4"/>
+<rect x="46.05" y="27.70" width="2.24" height="1.05" fill="#1d1d1d"/><rect x="46.13" y="27.30" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="46.13" y="28.70" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="46.69" y="27.30" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="46.69" y="28.70" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="47.25" y="27.30" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="47.25" y="28.70" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="47.81" y="27.30" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="47.81" y="28.70" width="0.4" height="0.45" fill="#cdd1d4"/>
+<rect x="51.05" y="27.70" width="2.24" height="1.05" fill="#1d1d1d"/><rect x="51.13" y="27.30" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="51.13" y="28.70" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="51.69" y="27.30" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="51.69" y="28.70" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="52.25" y="27.30" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="52.25" y="28.70" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="52.81" y="27.30" width="0.4" height="0.45" fill="#cdd1d4"/><rect x="52.81" y="28.70" width="0.4" height="0.45" fill="#cdd1d4"/>
+<rect x="41.37" y="27.54" width="1.60" height="0.80" fill="#1e1e1e"/><rect x="41.37" y="27.54" width="0.38" height="0.80" fill="#cdd1d4"/><rect x="42.58" y="27.54" width="0.38" height="0.80" fill="#cdd1d4"/>
+<rect x="2.60" y="36.36" width="0.80" height="1.50" fill="#f3e3b0"/><rect x="2.60" y="36.36" width="0.80" height="0.33" fill="#cdd1d4"/><rect x="2.60" y="37.53" width="0.80" height="0.33" fill="#cdd1d4"/><rect x="2.78" y="36.89" width="0.44" height="0.44" fill="#f0b43c" opacity=".85"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.05" fill="#eef3f2" transform="translate(1.73,37.11) rotate(-90)" text-anchor="middle">VCC</text>
+<rect x="2.60" y="40.25" width="0.80" height="1.50" fill="#f3e3b0"/><rect x="2.60" y="40.25" width="0.80" height="0.33" fill="#cdd1d4"/><rect x="2.60" y="41.42" width="0.80" height="0.33" fill="#cdd1d4"/><rect x="2.78" y="40.78" width="0.44" height="0.44" fill="#f0b43c" opacity=".85"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.05" fill="#eef3f2" transform="translate(1.73,41.00) rotate(-90)" text-anchor="middle">V+</text>
+<rect x="5.38" y="35.76" width="0.80" height="1.60" fill="#1e1e1e"/><rect x="5.38" y="35.76" width="0.80" height="0.38" fill="#cdd1d4"/><rect x="5.38" y="36.97" width="0.80" height="0.38" fill="#cdd1d4"/>
+<rect x="5.38" y="39.92" width="0.80" height="1.60" fill="#1e1e1e"/><rect x="5.38" y="39.92" width="0.80" height="0.38" fill="#cdd1d4"/><rect x="5.38" y="41.14" width="0.80" height="0.38" fill="#cdd1d4"/>
+<rect x="9.56" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="10.78" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="10.78" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="10.78" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="10.78" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="10.78" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="10.78" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="10.78" y="36.11" text-anchor="middle">0</text>
+<rect x="12.22" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="13.44" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="13.44" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="13.44" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="13.44" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="13.44" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="13.44" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="13.44" y="36.11" text-anchor="middle">1</text>
+<rect x="14.89" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="16.11" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="16.11" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="16.11" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="16.11" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="16.11" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="16.11" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="16.11" y="36.11" text-anchor="middle">2</text>
+<rect x="17.56" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<rect x="18.06" y="36.95" width="1.44" height="1.44" fill="url(#gold)"/><circle cx="18.78" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="18.78" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="18.78" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="18.78" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="18.78" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="18.78" y="36.11" text-anchor="middle">3</text>
+<rect x="22.89" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="24.11" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="24.11" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="24.11" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="24.11" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="24.11" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="24.11" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="24.11" y="36.11" text-anchor="middle">4</text>
+<rect x="25.56" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="26.78" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="26.78" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="26.78" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="26.78" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="26.78" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="26.78" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="26.78" y="36.11" text-anchor="middle">5</text>
+<rect x="28.22" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="29.44" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="29.44" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="29.44" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="29.44" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="29.44" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="29.44" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="29.44" y="36.11" text-anchor="middle">6</text>
+<rect x="30.89" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<rect x="31.39" y="36.95" width="1.44" height="1.44" fill="url(#gold)"/><circle cx="32.11" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="32.11" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="32.11" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="32.11" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="32.11" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="32.11" y="36.11" text-anchor="middle">7</text>
+<rect x="38.44" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="39.67" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="39.67" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="39.67" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="39.67" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="39.67" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="39.67" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="39.67" y="36.11" text-anchor="middle">8</text>
+<rect x="41.11" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="42.33" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="42.33" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="42.33" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="42.33" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="42.33" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="42.33" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="42.33" y="36.11" text-anchor="middle">9</text>
+<rect x="43.78" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="45.00" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="45.00" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="45.00" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="45.00" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="45.00" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="45.00" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="45.00" y="36.11" text-anchor="middle">10</text>
+<rect x="46.44" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<rect x="46.95" y="36.95" width="1.44" height="1.44" fill="url(#gold)"/><circle cx="47.67" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="47.67" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="47.67" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="47.67" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="47.67" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="47.67" y="36.11" text-anchor="middle">11</text>
+<rect x="50.94" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="52.17" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="52.17" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="52.17" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="52.17" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="52.17" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="52.17" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="52.17" y="36.11" text-anchor="middle">12</text>
+<rect x="53.61" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="54.83" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="54.83" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="54.83" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="54.83" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="54.83" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="54.83" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="54.83" y="36.11" text-anchor="middle">13</text>
+<rect x="56.28" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<circle cx="57.50" cy="37.67" r="0.72" fill="url(#gold)"/><circle cx="57.50" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="57.50" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="57.50" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="57.50" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="57.50" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="57.50" y="36.11" text-anchor="middle">14</text>
+<rect x="58.94" y="36.44" width="2.44" height="7.78" rx="0.4" fill="none" stroke="#eef3f2" stroke-width="0.12"/>
+<rect x="59.45" y="36.95" width="1.44" height="1.44" fill="url(#gold)"/><circle cx="60.17" cy="37.67" r="0.36" fill="#111"/>
+<circle cx="60.17" cy="40.33" r="0.72" fill="url(#gold)"/><circle cx="60.17" cy="40.33" r="0.36" fill="#111"/>
+<circle cx="60.17" cy="42.94" r="0.72" fill="url(#gold)"/><circle cx="60.17" cy="42.94" r="0.36" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="60.17" y="36.11" text-anchor="middle">15</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.35" fill="#eef3f2" x="35.78" y="38.22" text-anchor="middle">PWM</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.35" fill="#eef3f2" x="35.78" y="40.89" text-anchor="middle">V+</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.35" fill="#eef3f2" x="35.78" y="43.50" text-anchor="middle">GND</text>
+<rect x="63.11" y="21.95" width="1.44" height="1.44" fill="url(#gold)"/><circle cx="63.83" cy="22.67" r="0.36" fill="#111"/>
+<circle cx="66.33" cy="22.67" r="0.72" fill="url(#gold)"/><circle cx="66.33" cy="22.67" r="0.36" fill="#111"/>
+<circle cx="63.83" cy="25.17" r="0.72" fill="url(#gold)"/><circle cx="63.83" cy="25.17" r="0.36" fill="#111"/>
+<circle cx="66.33" cy="25.17" r="0.72" fill="url(#gold)"/><circle cx="66.33" cy="25.17" r="0.36" fill="#111"/>
+<circle cx="63.83" cy="27.78" r="0.72" fill="url(#gold)"/><circle cx="63.83" cy="27.78" r="0.36" fill="#111"/>
+<circle cx="66.33" cy="27.78" r="0.72" fill="url(#gold)"/><circle cx="66.33" cy="27.78" r="0.36" fill="#111"/>
+<circle cx="27.94" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="27.94" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="27.94" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="27.94" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="30.48" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="30.48" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="30.48" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="30.48" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="33.02" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="33.02" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="33.02" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="33.02" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="35.56" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="35.56" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="35.56" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="35.56" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="38.10" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="38.10" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="38.10" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="38.10" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="40.64" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="40.64" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="40.64" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="40.64" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="43.18" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="43.18" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="43.18" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="43.18" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="45.72" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="45.72" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="45.72" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="45.72" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="50.80" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="50.80" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="50.80" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="50.80" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="53.34" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="53.34" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="53.34" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="53.34" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="55.88" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="55.88" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="55.88" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="55.88" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="58.42" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="58.42" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="58.42" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="58.42" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="60.96" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="60.96" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="60.96" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="60.96" cy="51.20" r="0.38" fill="#111"/>
+<circle cx="63.50" cy="47.80" r="0.75" fill="url(#gold)"/><circle cx="63.50" cy="47.80" r="0.38" fill="#111"/>
+<circle cx="63.50" cy="51.20" r="0.75" fill="url(#gold)"/><circle cx="63.50" cy="51.20" r="0.38" fill="#111"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="30.48" y="49.95" text-anchor="middle">IOr</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="35.56" y="49.95" text-anchor="middle">3v</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="38.10" y="49.95" text-anchor="middle">5v</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="40.64" y="49.95" text-anchor="middle">Gnd</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.1" fill="#eef3f2" x="45.72" y="49.95" text-anchor="middle">Vin</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="33.28" y="52.94" text-anchor="middle">RST</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="50.80" y="49.95" text-anchor="middle">0</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="53.34" y="49.95" text-anchor="middle">1</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="55.88" y="49.95" text-anchor="middle">2</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="58.42" y="49.95" text-anchor="middle">3</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="60.96" y="49.95" text-anchor="middle">4</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="63.50" y="49.95" text-anchor="middle">5</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="57.15" y="53.00" text-anchor="middle">Analog In</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.0" fill="#eef3f2" x="61.06" y="45.72" text-anchor="middle">SDA</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.0" fill="#eef3f2" transform="translate(63.56,44.61) rotate(-90)" text-anchor="middle">SCL</text>
+<rect x="21.47" y="46.20" width="0.7" height="1.6" fill="url(#gold)"/>
+<rect x="22.37" y="46.20" width="0.7" height="1.6" fill="url(#gold)"/>
+<rect x="23.27" y="46.20" width="0.7" height="1.6" fill="url(#gold)"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.15" fill="#eef3f2" x="22.44" y="49.33" text-anchor="middle">VCC select</text>
+<rect x="1.23" y="45.84" width="1" height="0.8" fill="#cdd1d4"/><rect x="1.23" y="50.08" width="1" height="0.8" fill="#cdd1d4"/><rect x="9.32" y="45.84" width="1" height="0.8" fill="#cdd1d4"/><rect x="9.32" y="50.08" width="1" height="0.8" fill="#cdd1d4"/><rect x="1.93" y="45.44" width="7.69" height="5.83" rx="0.3" fill="url(#mt)" stroke="#8a9096" stroke-width="0.1"/><circle cx="5.78" cy="48.36" r="1.40" fill="#3a3d40" stroke="#bfb698" stroke-width="0.08"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="1.2" fill="#eef3f2" x="5.39" y="44.89" text-anchor="middle">Reset</text>
+</g>
+</svg>

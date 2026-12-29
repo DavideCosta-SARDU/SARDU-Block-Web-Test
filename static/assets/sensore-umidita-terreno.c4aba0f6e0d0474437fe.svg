@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="77" viewBox="0 0 220 77">
+<defs>
+  <linearGradient id="mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9ebed"/><stop offset=".55" stop-color="#c4c8cc"/><stop offset="1" stop-color="#a3a8ad"/></linearGradient>
+  <linearGradient id="mtv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eceef0"/><stop offset="1" stop-color="#a9aeb3"/></linearGradient>
+  <linearGradient id="blk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2e2e"/><stop offset="1" stop-color="#121212"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c766"/><stop offset="1" stop-color="#c8923a"/></linearGradient>
+  <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6efe2"/><stop offset="1" stop-color="#ddd2bd"/></linearGradient>
+  <radialGradient id="cap" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f4f5f6"/><stop offset="1" stop-color="#a7adb2"/></radialGradient>
+  <radialGradient id="btn" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#fbf6e6"/><stop offset="1" stop-color="#d8cfb3"/></radialGradient>
+  <radialGradient id="sld" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f2f3f4"/><stop offset=".6" stop-color="#c2c6ca"/><stop offset="1" stop-color="#8f959b"/></radialGradient>
+</defs>
+<g transform="translate(2.00,1.99) scale(3.1745)">
+<g transform="translate(0,23.000) rotate(-90) scale(0.063889) translate(0,-82)">
+<path fill-rule="evenodd" d="M30,92 H330 Q360,92 360,122 V430 Q360,470 335,500 Q320,520 320,560 V580 H255 V560 Q255,510 180,510 Q105,510 105,560 V580 H40 V560 Q40,520 25,500 Q0,470 0,430 V122 Q0,92 30,92 Z M19.00,272.00 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0 Z M262.00,272.00 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0 Z" fill="#151515" stroke="#000" stroke-width="2"/>
+<circle cx="57" cy="272" r="45" fill="none" stroke="url(#gold)" stroke-width="15"/>
+<circle cx="102.0" cy="272.0" r="3.5" fill="#ffffff"/>
+<circle cx="88.8" cy="303.8" r="3.5" fill="#ffffff"/>
+<circle cx="57.0" cy="317.0" r="3.5" fill="#ffffff"/>
+<circle cx="25.2" cy="303.8" r="3.5" fill="#ffffff"/>
+<circle cx="12.0" cy="272.0" r="3.5" fill="#ffffff"/>
+<circle cx="25.2" cy="240.2" r="3.5" fill="#ffffff"/>
+<circle cx="57.0" cy="227.0" r="3.5" fill="#ffffff"/>
+<circle cx="88.8" cy="240.2" r="3.5" fill="#ffffff"/>
+<circle cx="300" cy="272" r="45" fill="none" stroke="url(#gold)" stroke-width="15"/>
+<circle cx="345.0" cy="272.0" r="3.5" fill="#ffffff"/>
+<circle cx="331.8" cy="303.8" r="3.5" fill="#ffffff"/>
+<circle cx="300.0" cy="317.0" r="3.5" fill="#ffffff"/>
+<circle cx="268.2" cy="303.8" r="3.5" fill="#ffffff"/>
+<circle cx="255.0" cy="272.0" r="3.5" fill="#ffffff"/>
+<circle cx="268.2" cy="240.2" r="3.5" fill="#ffffff"/>
+<circle cx="300.0" cy="227.0" r="3.5" fill="#ffffff"/>
+<circle cx="331.8" cy="240.2" r="3.5" fill="#ffffff"/>
+<path d="M0,575 H105 V1040 L60.5,1147 H44.5 L0,1040 Z" fill="url(#gold)" stroke="#a87a22" stroke-width="2"/>
+<circle cx="18.5" cy="603.0" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="603.0" r="6.5" fill="#ffffff"/>
+<circle cx="86.5" cy="603.0" r="6.5" fill="#ffffff"/>
+<circle cx="18.5" cy="663.2" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="663.2" r="6.5" fill="#ffffff"/>
+<circle cx="86.5" cy="663.2" r="6.5" fill="#ffffff"/>
+<circle cx="18.5" cy="723.4" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="723.4" r="6.5" fill="#ffffff"/>
+<circle cx="86.5" cy="723.4" r="6.5" fill="#ffffff"/>
+<circle cx="18.5" cy="783.6" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="783.6" r="6.5" fill="#ffffff"/>
+<circle cx="86.5" cy="783.6" r="6.5" fill="#ffffff"/>
+<circle cx="18.5" cy="843.8" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="843.8" r="6.5" fill="#ffffff"/>
+<circle cx="86.5" cy="843.8" r="6.5" fill="#ffffff"/>
+<circle cx="18.5" cy="904.0" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="904.0" r="6.5" fill="#ffffff"/>
+<circle cx="86.5" cy="904.0" r="6.5" fill="#ffffff"/>
+<circle cx="18.5" cy="964.2" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="964.2" r="6.5" fill="#ffffff"/>
+<circle cx="86.5" cy="964.2" r="6.5" fill="#ffffff"/>
+<circle cx="18.5" cy="1024.4" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="1024.4" r="6.5" fill="#ffffff"/>
+<circle cx="86.5" cy="1024.4" r="6.5" fill="#ffffff"/>
+<circle cx="52.5" cy="1083" r="6.5" fill="#ffffff"/>
+<path d="M255,575 H360 V1040 L315.5,1147 H299.5 L255,1040 Z" fill="url(#gold)" stroke="#a87a22" stroke-width="2"/>
+<circle cx="273.5" cy="603.0" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="603.0" r="6.5" fill="#ffffff"/>
+<circle cx="341.5" cy="603.0" r="6.5" fill="#ffffff"/>
+<circle cx="273.5" cy="663.2" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="663.2" r="6.5" fill="#ffffff"/>
+<circle cx="341.5" cy="663.2" r="6.5" fill="#ffffff"/>
+<circle cx="273.5" cy="723.4" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="723.4" r="6.5" fill="#ffffff"/>
+<circle cx="341.5" cy="723.4" r="6.5" fill="#ffffff"/>
+<circle cx="273.5" cy="783.6" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="783.6" r="6.5" fill="#ffffff"/>
+<circle cx="341.5" cy="783.6" r="6.5" fill="#ffffff"/>
+<circle cx="273.5" cy="843.8" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="843.8" r="6.5" fill="#ffffff"/>
+<circle cx="341.5" cy="843.8" r="6.5" fill="#ffffff"/>
+<circle cx="273.5" cy="904.0" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="904.0" r="6.5" fill="#ffffff"/>
+<circle cx="341.5" cy="904.0" r="6.5" fill="#ffffff"/>
+<circle cx="273.5" cy="964.2" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="964.2" r="6.5" fill="#ffffff"/>
+<circle cx="341.5" cy="964.2" r="6.5" fill="#ffffff"/>
+<circle cx="273.5" cy="1024.4" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="1024.4" r="6.5" fill="#ffffff"/>
+<circle cx="341.5" cy="1024.4" r="6.5" fill="#ffffff"/>
+<circle cx="307.5" cy="1083" r="6.5" fill="#ffffff"/>
+<rect x="133" y="190" width="14" height="28" rx="6" fill="url(#mtv)"/>
+<rect x="168" y="190" width="14" height="28" rx="6" fill="url(#mtv)"/>
+<rect x="203" y="190" width="14" height="28" rx="6" fill="url(#mtv)"/>
+<rect x="98" y="82" width="157" height="116" rx="4" fill="url(#ivory)" stroke="#b9ad96" stroke-width="2"/>
+<rect x="108" y="82" width="20" height="60" fill="#d9ccb3"/><rect x="225" y="82" width="20" height="60" fill="#d9ccb3"/>
+<rect x="135" y="100" width="10" height="35" fill="#cfc3aa"/>
+<rect x="205" y="100" width="10" height="35" fill="#cfc3aa"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="bold" font-size="30" fill="#ffffff" x="140" y="250" text-anchor="middle">S</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="bold" font-size="30" fill="#ffffff" x="175" y="250" text-anchor="middle">V</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="bold" font-size="30" fill="#ffffff" x="210" y="250" text-anchor="middle">G</text>
+<rect x="105.0" y="353.0" width="16" height="34" fill="#1e1e1e"/><rect x="105.0" y="353.0" width="16" height="9" fill="#e8e8e8"/><rect x="105.0" y="378.0" width="16" height="9" fill="#e8e8e8"/>
+<rect x="135" y="358" width="34" height="24" fill="url(#blk)"/><rect x="146" y="346" width="10" height="12" fill="#cdd1d4"/><rect x="138" y="382" width="8" height="10" fill="#cdd1d4"/><rect x="158" y="382" width="8" height="10" fill="#cdd1d4"/>
+<rect x="190.0" y="353.0" width="16" height="34" fill="#1e1e1e"/><rect x="190.0" y="353.0" width="16" height="9" fill="#e8e8e8"/><rect x="190.0" y="378.0" width="16" height="9" fill="#e8e8e8"/>
+<rect x="220.0" y="353.0" width="16" height="34" fill="#1e1e1e"/><rect x="220.0" y="353.0" width="16" height="9" fill="#e8e8e8"/><rect x="220.0" y="378.0" width="16" height="9" fill="#e8e8e8"/>
+<rect x="250.0" y="353.0" width="16" height="34" fill="#1e1e1e"/><rect x="250.0" y="353.0" width="16" height="9" fill="#e8e8e8"/><rect x="250.0" y="378.0" width="16" height="9" fill="#e8e8e8"/>
+<text font-family="'DejaVu Sans', Arial, sans-serif" font-weight="bold" font-size="28" fill="#d8b24a" x="180" y="448" text-anchor="middle">Moisture</text>
+<text font-family="'DejaVu Sans', Arial, sans-serif" font-weight="bold" font-size="28" fill="#d8b24a" x="180" y="480" text-anchor="middle">Sensor</text>
+<g id="logo" transform="translate(110,265)"><!-- area 9 x 4.5 mm --></g>
+</g>
+</g>
+</svg>

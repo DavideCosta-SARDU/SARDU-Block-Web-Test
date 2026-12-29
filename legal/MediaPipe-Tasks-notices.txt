@@ -1,0 +1,22 @@
+MediaPipe Tasks Vision 0.10.21 and MediaPipe models
+Copyright The MediaPipe Authors and Google LLC.
+
+The MediaPipe runtime and models are distributed separately from the
+SARDU-Block extension code. The MediaPipe project and the model releases
+below use the Apache License, Version 2.0. The full Apache License and
+notices for shared MediaPipe, LiteRT and related components are included
+in Face-Sensing-detector-notices.txt in this directory.
+
+Upstream source and runtime:
+https://github.com/google-ai-edge/mediapipe/tree/v0.10.21
+https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.21
+
+Model releases:
+https://huggingface.co/litert-community/MediaPipe-GestureRecognizer
+https://huggingface.co/litert-community/MediaPipe-FaceLandmarker
+https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Lite
+https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Selfie-Landscape
+https://huggingface.co/litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0
+
+The distribution uses unchanged model and runtime files. File sources
+and SHA-256 digests are recorded in scripts/media-pipe-assets.json.

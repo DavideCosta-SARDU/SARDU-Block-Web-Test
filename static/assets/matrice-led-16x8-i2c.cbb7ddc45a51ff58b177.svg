@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="119" viewBox="0 0 220 119">
+<defs>
+  <linearGradient id="mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9ebed"/><stop offset=".55" stop-color="#c4c8cc"/><stop offset="1" stop-color="#a3a8ad"/></linearGradient>
+  <linearGradient id="mtv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eceef0"/><stop offset="1" stop-color="#a9aeb3"/></linearGradient>
+  <linearGradient id="blk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2e2e"/><stop offset="1" stop-color="#121212"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c766"/><stop offset="1" stop-color="#c8923a"/></linearGradient>
+  <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6efe2"/><stop offset="1" stop-color="#ddd2bd"/></linearGradient>
+  <radialGradient id="cap" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f4f5f6"/><stop offset="1" stop-color="#a7adb2"/></radialGradient>
+  <radialGradient id="btn" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#fbf6e6"/><stop offset="1" stop-color="#d8cfb3"/></radialGradient>
+  <radialGradient id="sld" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f2f3f4"/><stop offset=".6" stop-color="#c2c6ca"/><stop offset="1" stop-color="#8f959b"/></radialGradient>
+</defs>
+<g transform="translate(2.00,2.02) scale(4.7131)">
+<path fill-rule="evenodd" d="M2.0,0 H40.68 Q42.68,0 42.68,2.0 V22.39 Q42.68,24.39 40.68,24.39 H2.0 Q0,24.39 0,22.39 V2.0 Q0,0 2.0,0 Z M0.59,1.36 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z M39.72,1.36 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z M0.59,23.37 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z M39.72,23.37 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z " fill="#c4151c" stroke="#8e0f14" stroke-width="0.15"/>
+<rect x="42.08" y="7.47" width="3.75" height="0.64" rx="0.15" fill="url(#mtv)" stroke="#6f757b" stroke-width="0.05"/>
+<rect x="42.08" y="10.01" width="3.75" height="0.64" rx="0.15" fill="url(#mtv)" stroke="#6f757b" stroke-width="0.05"/>
+<rect x="42.08" y="12.55" width="3.75" height="0.64" rx="0.15" fill="url(#mtv)" stroke="#6f757b" stroke-width="0.05"/>
+<rect x="42.08" y="15.09" width="3.75" height="0.64" rx="0.15" fill="url(#mtv)" stroke="#6f757b" stroke-width="0.05"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="bold" font-size="1.55" fill="#eef3f2" x="28.96" y="1.95" text-anchor="middle">I2C LED Matrix 16x8</text>
+<rect x="0.61" y="1.86" width="20.83" height="21.00" fill="#101014" stroke="#2a2a30" stroke-width="0.08"/>
+<rect x="21.44" y="1.86" width="20.83" height="21.00" fill="#101014" stroke="#2a2a30" stroke-width="0.08"/>
+<line x1="21.44" y1="1.86" x2="21.44" y2="22.87" stroke="#b9b9c0" stroke-width="0.12"/>
+<defs><radialGradient id="dot" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#9d9da8"/><stop offset=".8" stop-color="#8a8a95"/><stop offset="1" stop-color="#b8b8c2"/></radialGradient></defs>
+<circle cx="1.89" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="4.50" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="7.11" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="9.72" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="12.33" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="14.94" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="17.54" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="20.15" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="22.86" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="25.46" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="28.05" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="30.65" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="33.24" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="35.84" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="38.43" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="41.03" cy="3.22" r="0.95" fill="url(#dot)"/>
+<circle cx="1.89" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="4.50" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="7.11" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="9.72" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="12.33" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="14.94" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="17.54" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="20.15" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="22.86" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="25.46" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="28.05" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="30.65" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="33.24" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="35.84" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="38.43" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="41.03" cy="5.83" r="0.95" fill="url(#dot)"/>
+<circle cx="1.89" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="4.50" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="7.11" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="9.72" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="12.33" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="14.94" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="17.54" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="20.15" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="22.86" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="25.46" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="28.05" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="30.65" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="33.24" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="35.84" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="38.43" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="41.03" cy="8.44" r="0.95" fill="url(#dot)"/>
+<circle cx="1.89" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="4.50" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="7.11" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="9.72" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="12.33" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="14.94" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="17.54" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="20.15" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="22.86" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="25.46" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="28.05" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="30.65" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="33.24" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="35.84" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="38.43" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="41.03" cy="11.05" r="0.95" fill="url(#dot)"/>
+<circle cx="1.89" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="4.50" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="7.11" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="9.72" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="12.33" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="14.94" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="17.54" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="20.15" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="22.86" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="25.46" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="28.05" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="30.65" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="33.24" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="35.84" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="38.43" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="41.03" cy="13.67" r="0.95" fill="url(#dot)"/>
+<circle cx="1.89" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="4.50" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="7.11" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="9.72" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="12.33" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="14.94" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="17.54" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="20.15" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="22.86" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="25.46" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="28.05" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="30.65" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="33.24" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="35.84" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="38.43" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="41.03" cy="16.28" r="0.95" fill="url(#dot)"/>
+<circle cx="1.89" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="4.50" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="7.11" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="9.72" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="12.33" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="14.94" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="17.54" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="20.15" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="22.86" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="25.46" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="28.05" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="30.65" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="33.24" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="35.84" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="38.43" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="41.03" cy="18.89" r="0.95" fill="url(#dot)"/>
+<circle cx="1.89" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="4.50" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="7.11" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="9.72" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="12.33" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="14.94" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="17.54" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="20.15" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="22.86" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="25.46" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="28.05" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="30.65" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="33.24" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="35.84" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="38.43" cy="21.50" r="0.95" fill="url(#dot)"/>
+<circle cx="41.03" cy="21.50" r="0.95" fill="url(#dot)"/>
+</g>
+</svg>

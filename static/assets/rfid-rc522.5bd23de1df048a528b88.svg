@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="215" height="140" viewBox="0 0 215 140">
+<defs>
+  <linearGradient id="mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9ebed"/><stop offset=".55" stop-color="#c4c8cc"/><stop offset="1" stop-color="#a3a8ad"/></linearGradient>
+  <linearGradient id="mtv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eceef0"/><stop offset="1" stop-color="#a9aeb3"/></linearGradient>
+  <linearGradient id="blk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2e2e"/><stop offset="1" stop-color="#121212"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c766"/><stop offset="1" stop-color="#c8923a"/></linearGradient>
+  <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6efe2"/><stop offset="1" stop-color="#ddd2bd"/></linearGradient>
+  <radialGradient id="cap" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f4f5f6"/><stop offset="1" stop-color="#a7adb2"/></radialGradient>
+  <radialGradient id="btn" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#fbf6e6"/><stop offset="1" stop-color="#d8cfb3"/></radialGradient>
+  <radialGradient id="sld" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f2f3f4"/><stop offset=".6" stop-color="#c2c6ca"/><stop offset="1" stop-color="#8f959b"/></radialGradient>
+</defs>
+<g transform="translate(1.95,2.00) scale(3.4000)">
+<g transform="translate(0,40.000) rotate(-90) scale(0.119403) translate(-281,-40)">
+<path fill-rule="evenodd" d="M284,40 H613 Q616,40 616,43 V557 Q616,560 613,560 H284 Q281,560 281,557 V43 Q281,40 284,40 Z M287.00,175.00 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z M587.00,178.00 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z M328.00,503.00 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 Z M544.00,503.00 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 Z" fill="#16508a" stroke="#0e3a66" stroke-width="1.5"/>
+<path d="M340,196 H308 Q300,196 300,204 V544 Q300,552 308,552 H590 Q598,552 598,544 V204 Q598,196 590,196 H558" fill="none" stroke="#2c6aa8" stroke-width="2.4"/>
+<path d="M346,202 H314 Q306,202 306,210 V538 Q306,546 314,546 H584 Q592,546 592,538 V210 Q592,202 584,202 H552" fill="none" stroke="#2c6aa8" stroke-width="2.4"/>
+<path d="M352,208 H320 Q312,208 312,216 V532 Q312,540 320,540 H578 Q586,540 586,532 V216 Q586,208 578,208 H546" fill="none" stroke="#2c6aa8" stroke-width="2.4"/>
+<path d="M358,214 H326 Q318,214 318,222 V526 Q318,534 326,534 H572 Q580,534 580,526 V222 Q580,214 572,214 H540" fill="none" stroke="#2c6aa8" stroke-width="2.4"/>
+<path d="M340,196 L360,215 H535 L556,196" fill="none" stroke="#2c6aa8" stroke-width="2.4"/>
+<rect x="368" y="42" width="176" height="20" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<circle cx="380.0" cy="52" r="6.5" fill="url(#sld)"/><circle cx="380.0" cy="52" r="2.6" fill="#6a7076"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8.5" fill="#eef3f2" transform="translate(380.0,73) rotate(180)" text-anchor="middle">3.3V</text>
+<circle cx="401.7" cy="52" r="6.5" fill="url(#sld)"/><circle cx="401.7" cy="52" r="2.6" fill="#6a7076"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8.5" fill="#eef3f2" transform="translate(401.7,73) rotate(180)" text-anchor="middle">RST</text>
+<circle cx="423.4" cy="52" r="6.5" fill="url(#sld)"/><circle cx="423.4" cy="52" r="2.6" fill="#6a7076"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8.5" fill="#eef3f2" transform="translate(423.4,73) rotate(180)" text-anchor="middle">GND</text>
+<circle cx="445.1" cy="52" r="6.5" fill="url(#sld)"/><circle cx="445.1" cy="52" r="2.6" fill="#6a7076"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8.5" fill="#eef3f2" transform="translate(445.1,73) rotate(180)" text-anchor="middle">IRQ</text>
+<circle cx="466.8" cy="52" r="6.5" fill="url(#sld)"/><circle cx="466.8" cy="52" r="2.6" fill="#6a7076"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8.5" fill="#eef3f2" transform="translate(466.8,73) rotate(180)" text-anchor="middle">MISO</text>
+<circle cx="488.5" cy="52" r="6.5" fill="url(#sld)"/><circle cx="488.5" cy="52" r="2.6" fill="#6a7076"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8.5" fill="#eef3f2" transform="translate(488.5,73) rotate(180)" text-anchor="middle">MOSI</text>
+<circle cx="510.2" cy="52" r="6.5" fill="url(#sld)"/><circle cx="510.2" cy="52" r="2.6" fill="#6a7076"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8.5" fill="#eef3f2" transform="translate(510.2,73) rotate(180)" text-anchor="middle">SCK</text>
+<rect x="523.9" y="44" width="16" height="16" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<circle cx="531.9" cy="52" r="6.5" fill="url(#sld)"/><circle cx="531.9" cy="52" r="2.6" fill="#6a7076"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8.5" fill="#eef3f2" transform="translate(531.9,73) rotate(180)" text-anchor="middle">SDA</text>
+<rect x="306.0" y="58.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="309.0" y="61.5" width="22" height="9" fill="#f1efe6"/><rect x="309.0" y="61.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="325.5" y="61.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(290.0,66.0) rotate(90)" text-anchor="middle">D1</text>
+<rect x="306.0" y="82.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="309.0" y="85.5" width="22" height="9" fill="#1e1e1e"/><rect x="309.0" y="85.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="325.5" y="85.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(290.0,90.0) rotate(90)" text-anchor="middle">R1</text>
+<rect x="306.0" y="107.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="309.0" y="110.5" width="22" height="9" fill="#2a2a2a"/><rect x="309.0" y="110.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="325.5" y="110.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(290.0,115.0) rotate(90)" text-anchor="middle">L1</text>
+<rect x="306.0" y="133.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="309.0" y="136.5" width="22" height="9" fill="#2a2a2a"/><rect x="309.0" y="136.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="325.5" y="136.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(290.0,141.0) rotate(90)" text-anchor="middle">L2</text>
+<rect x="366.0" y="82.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="369.0" y="85.5" width="22" height="9" fill="#c9a77c"/><rect x="369.0" y="85.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="385.5" y="85.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(407.0,90.0) rotate(90)" text-anchor="middle">C1</text>
+<rect x="366.0" y="108.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="369.0" y="111.5" width="22" height="9" fill="#1e1e1e"/><rect x="369.0" y="111.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="385.5" y="111.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(407.0,116.0) rotate(90)" text-anchor="middle">R2</text>
+<rect x="366.0" y="134.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="369.0" y="137.5" width="22" height="9" fill="#c9a77c"/><rect x="369.0" y="137.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="385.5" y="137.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(407.0,142.0) rotate(90)" text-anchor="middle">C4</text>
+<rect x="366.0" y="162.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="369.0" y="165.5" width="22" height="9" fill="#c9a77c"/><rect x="369.0" y="165.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="385.5" y="165.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(407.0,170.0) rotate(90)" text-anchor="middle">C5</text>
+<rect x="504.0" y="84.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="507.0" y="87.5" width="22" height="9" fill="#c9a77c"/><rect x="507.0" y="87.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="523.5" y="87.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(545.0,92.0) rotate(90)" text-anchor="middle">C2</text>
+<rect x="504.0" y="112.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="507.0" y="115.5" width="22" height="9" fill="#1e1e1e"/><rect x="507.0" y="115.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="523.5" y="115.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(545.0,120.0) rotate(90)" text-anchor="middle">R3</text>
+<rect x="504.0" y="138.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="507.0" y="141.5" width="22" height="9" fill="#1e1e1e"/><rect x="507.0" y="141.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="523.5" y="141.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(545.0,146.0) rotate(90)" text-anchor="middle">R4</text>
+<rect x="504.0" y="162.5" width="28.0" height="15.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="507.0" y="165.5" width="22" height="9" fill="#c9a77c"/><rect x="507.0" y="165.5" width="5.5" height="9" fill="#cdd1d4"/><rect x="523.5" y="165.5" width="5.5" height="9" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" transform="translate(545.0,170.0) rotate(90)" text-anchor="middle">C3</text>
+<rect x="558.5" y="84.0" width="15.0" height="28.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="561.5" y="87.0" width="9" height="22" fill="#c9a77c"/><rect x="561.5" y="87.0" width="2.2" height="22" fill="#cdd1d4"/><rect x="568.2" y="87.0" width="2.2" height="22" fill="#cdd1d4"/>
+<rect x="558.5" y="136.0" width="15.0" height="28.0" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="561.5" y="139.0" width="9" height="22" fill="#c9a77c"/><rect x="561.5" y="139.0" width="2.2" height="22" fill="#cdd1d4"/><rect x="568.2" y="139.0" width="2.2" height="22" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" x="561" y="52" text-anchor="middle">C13</text>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" x="566" y="177" text-anchor="middle">C12</text>
+<rect x="586" y="58" width="28" height="94" rx="14" fill="url(#mt)" stroke="#8e949a" stroke-width="1"/><rect x="590" y="63" width="20" height="84" rx="10" fill="none" stroke="#e6e8ea" stroke-width="1"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="9" fill="#8a9096" transform="translate(603,105) rotate(-90)" text-anchor="middle">27.120</text>
+<rect x="431.1" y="107" width="1.8" height="3" fill="#cdd1d4"/><rect x="431.1" y="146" width="1.8" height="3" fill="#cdd1d4"/><rect x="426" y="113.0" width="3" height="1.8" fill="#cdd1d4"/><rect x="465" y="113.0" width="3" height="1.8" fill="#cdd1d4"/>
+<rect x="435.5" y="107" width="1.8" height="3" fill="#cdd1d4"/><rect x="435.5" y="146" width="1.8" height="3" fill="#cdd1d4"/><rect x="426" y="117.4" width="3" height="1.8" fill="#cdd1d4"/><rect x="465" y="117.4" width="3" height="1.8" fill="#cdd1d4"/>
+<rect x="439.9" y="107" width="1.8" height="3" fill="#cdd1d4"/><rect x="439.9" y="146" width="1.8" height="3" fill="#cdd1d4"/><rect x="426" y="121.8" width="3" height="1.8" fill="#cdd1d4"/><rect x="465" y="121.8" width="3" height="1.8" fill="#cdd1d4"/>
+<rect x="444.3" y="107" width="1.8" height="3" fill="#cdd1d4"/><rect x="444.3" y="146" width="1.8" height="3" fill="#cdd1d4"/><rect x="426" y="126.2" width="3" height="1.8" fill="#cdd1d4"/><rect x="465" y="126.2" width="3" height="1.8" fill="#cdd1d4"/>
+<rect x="448.7" y="107" width="1.8" height="3" fill="#cdd1d4"/><rect x="448.7" y="146" width="1.8" height="3" fill="#cdd1d4"/><rect x="426" y="130.6" width="3" height="1.8" fill="#cdd1d4"/><rect x="465" y="130.6" width="3" height="1.8" fill="#cdd1d4"/>
+<rect x="453.1" y="107" width="1.8" height="3" fill="#cdd1d4"/><rect x="453.1" y="146" width="1.8" height="3" fill="#cdd1d4"/><rect x="426" y="135.0" width="3" height="1.8" fill="#cdd1d4"/><rect x="465" y="135.0" width="3" height="1.8" fill="#cdd1d4"/>
+<rect x="457.5" y="107" width="1.8" height="3" fill="#cdd1d4"/><rect x="457.5" y="146" width="1.8" height="3" fill="#cdd1d4"/><rect x="426" y="139.4" width="3" height="1.8" fill="#cdd1d4"/><rect x="465" y="139.4" width="3" height="1.8" fill="#cdd1d4"/>
+<rect x="461.9" y="107" width="1.8" height="3" fill="#cdd1d4"/><rect x="461.9" y="146" width="1.8" height="3" fill="#cdd1d4"/><rect x="426" y="143.8" width="3" height="1.8" fill="#cdd1d4"/><rect x="465" y="143.8" width="3" height="1.8" fill="#cdd1d4"/>
+<rect x="429" y="110" width="36" height="36" rx="2" fill="url(#blk)"/><circle cx="434" cy="115" r="1.6" fill="#555"/>
+<rect x="370.0" y="238" width="22" height="36" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="376.5" y="247" width="9" height="20" fill="#c9a77c"/><rect x="376.5" y="247" width="9" height="5" fill="#cdd1d4"/><rect x="376.5" y="262" width="9" height="5" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" x="381.0" y="292" text-anchor="middle">C10</text>
+<rect x="396.5" y="238" width="22" height="36" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="403.0" y="247" width="9" height="20" fill="#c9a77c"/><rect x="403.0" y="247" width="9" height="5" fill="#cdd1d4"/><rect x="403.0" y="262" width="9" height="5" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" x="407.5" y="292" text-anchor="middle">C8</text>
+<rect x="423.0" y="238" width="22" height="36" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="429.5" y="247" width="9" height="20" fill="#c9a77c"/><rect x="429.5" y="247" width="9" height="5" fill="#cdd1d4"/><rect x="429.5" y="262" width="9" height="5" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" x="434.0" y="292" text-anchor="middle">C6</text>
+<rect x="449.5" y="238" width="22" height="36" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="456.0" y="247" width="9" height="20" fill="#c9a77c"/><rect x="456.0" y="247" width="9" height="5" fill="#cdd1d4"/><rect x="456.0" y="262" width="9" height="5" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" x="460.5" y="292" text-anchor="middle">C7</text>
+<rect x="476.0" y="238" width="22" height="36" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="482.5" y="247" width="9" height="20" fill="#c9a77c"/><rect x="482.5" y="247" width="9" height="5" fill="#cdd1d4"/><rect x="482.5" y="262" width="9" height="5" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" x="487.0" y="292" text-anchor="middle">C9</text>
+<rect x="502.5" y="238" width="22" height="36" fill="none" stroke="#eef3f2" stroke-width="1"/>
+<rect x="509.0" y="247" width="9" height="20" fill="#c9a77c"/><rect x="509.0" y="247" width="9" height="5" fill="#cdd1d4"/><rect x="509.0" y="262" width="9" height="5" fill="#cdd1d4"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="normal" font-size="8" fill="#eef3f2" x="513.5" y="292" text-anchor="middle">C11</text>
+<circle cx="447" cy="390" r="3" fill="#eef3f2"/>
+<path d="M432.8,378.9 A18,18 0 0,0 432.8,401.1" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M461.2,378.9 A18,18 0 0,1 461.2,401.1" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M417.1,366.6 A38,38 0 0,0 417.1,413.4" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M476.9,366.6 A38,38 0 0,1 476.9,413.4" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M401.3,354.3 A58,58 0 0,0 401.3,425.7" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M492.7,354.3 A58,58 0 0,1 492.7,425.7" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M384.0,340.7 A80,80 0 0,0 384.0,439.3" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M510.0,340.7 A80,80 0 0,1 510.0,439.3" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M366.6,327.2 A102,102 0 0,0 366.6,452.8" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M527.4,327.2 A102,102 0 0,1 527.4,452.8" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M356.4,302.5 A126,126 0 0,0 356.4,477.5" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<path d="M537.6,302.5 A126,126 0 0,1 537.6,477.5" fill="none" stroke="#eef3f2" stroke-width="4" stroke-linecap="round"/>
+<text font-family="'DejaVu Sans Mono', Consolas, 'Courier New', monospace" font-weight="bold" font-size="22" fill="#eef3f2" x="447" y="508" text-anchor="middle" textLength="150" lengthAdjust="spacingAndGlyphs">RFID-RC522</text>
+</g>
+</g>
+</svg>

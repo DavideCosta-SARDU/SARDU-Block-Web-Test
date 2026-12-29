@@ -1,0 +1,20 @@
+IL CIFRARIO DI CESARE
+
+1. In Codice, aggiungi il blocco «mostra sfida» e scegli se cifrare o decifrare. Imposta chiave e difficoltà.
+2. Esegui il blocco. In Edu, leggi la frase e guarda la chiave.
+3. Per cifrare, sposta le lettere nel verso indicato dalla chiave. Per decifrare, usa lo spostamento inverso.
+4. Scrivi la frase risultante e premi Conferma. Ogni sfida risolta vale un punto.
+
+Con la chiave +2, A diventa C quando cifri e C torna A quando decifri. Gli spazi e la punteggiatura restano uguali.
+
+DIFFICOLTÀ
+Guidato mostra la tabella completa e aiuta a riconoscere le lettere errate mentre scrivi.
+Facile mostra la tabella completa.
+Intermedio mostra i caratteri di partenza.
+Difficile propone frasi più lunghe senza tabella.
+
+FRASI PERSONALIZZATE
+Il file frasi.json si trova in Preferenze\Edu\CifrarioDiCesare, dentro la cartella di SARDU-Block.
+Le frasi in chiaro possono essere usate per cifrare, per decifrare o per entrambe le sfide.
+Per inserire una frase già cifrata, scegli Decifrare e indica la chiave usata per cifrarla.
+Puoi modificare anche questo Regole.txt nella stessa cartella. Riapri Regole per leggere la versione aggiornata.

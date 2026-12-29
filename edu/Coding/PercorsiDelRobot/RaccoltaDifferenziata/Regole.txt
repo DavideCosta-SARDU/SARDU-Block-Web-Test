@@ -1,0 +1,13 @@
+RACCOLTA DIFFERENZIATA
+
+1. Guarda il rifiuto e scegli il cestino giusto.
+2. Prepara la sequenza con le carte delle mosse. In Codice trovi gli stessi blocchi.
+3. Guida il robot fino al rifiuto e aggiungi «Raccogli il rifiuto».
+4. Porta il robot nella casella 6 sotto il cestino scelto e usa «Deposita il rifiuto».
+5. Premi «VAI» per eseguire tutte le mosse. Dopo una consegna riuscita puoi passare al livello successivo.
+
+A Umido e organico · B Plastica · C Carta e cartone · D Vetro e metallo · E Misto secco
+
+PUNTI
+5 punti se usi il minimo, 3 con una mossa in più, 1 con due o più mosse in più, 0 se non completi la raccolta. Se scegli il cestino sbagliato, il robot tiene il rifiuto e il tentativo vale 0.
+Contano soltanto spostamenti e rotazioni, compresa la strada fino al rifiuto e dal rifiuto al cestino.

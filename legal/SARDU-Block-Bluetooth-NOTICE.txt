@@ -1,0 +1,6 @@
+The Bluetooth word mark and logos are registered trademarks owned by Bluetooth SIG, Inc.
+The original white figure mark is retained in src/lib/sardu-block-bluetooth-official.json.
+Source: https://www.bluetooth.com/wp-content/uploads/2022/06/Brand-Guide-and-Logos-English.zip
+Entry: Bluetooth Figure Mark/RGB/svg/Bluetooth_FM_White.svg
+Brand guidelines: https://www.bluetooth.com/develop-with-bluetooth/marketing-branding/
+These trademark assets are separate from the licenses of the software implementations.

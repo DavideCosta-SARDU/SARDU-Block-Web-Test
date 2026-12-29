@@ -1,0 +1,10 @@
+PERCORSI DEL ROBOT
+
+1. Guarda dove si trova il robot e in che direzione punta.
+2. Scegli le carte delle mosse. Le frecce avanti e indietro spostano il robot di una casella. Le svolte lo ruotano sul posto.
+3. Premi «VAI» per eseguire la sequenza. Il robot prende la stella quando raggiunge la sua casella. In Codice trovi gli stessi blocchi.
+4. Se la sfida riesce, premi «Vai avanti». Con mosse in più puoi scegliere di riprovare.
+
+PUNTI
+5 punti se usi il minimo di mosse, 3 se ne usi una in più, 1 se ne usi almeno due in più, 0 se non completi la sfida.
+Contano gli spostamenti e le rotazioni. Prendere il premio e usare «VAI» non contano.

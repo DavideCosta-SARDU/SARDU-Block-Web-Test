@@ -1,0 +1,106 @@
+/* Font files are distributed unmodified with each family's original OFL.txt. */
+@font-face {
+    font-family: 'Liberation Sans';
+    src: url('./Liberation_Sans/LiberationSans-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Liberation Sans';
+    src: url('./Liberation_Sans/LiberationSans-Bold.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Inconsolata';
+    src: url('./Inconsolata/Inconsolata-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Atkinson Hyperlegible Next';
+    src: url('./Atkinson_Hyperlegible_Next/AtkinsonHyperlegibleNext-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 200 800;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Inclusive Sans';
+    src: url('./Inclusive_Sans/InclusiveSans-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 300 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Andika';
+    src: url('./Andika/Andika-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Andika';
+    src: url('./Andika/Andika-Bold.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Lexend';
+    src: url('./Lexend/Lexend-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Comic Neue';
+    src: url('./Comic_Neue/ComicNeue-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Comic Neue';
+    src: url('./Comic_Neue/ComicNeue-Bold.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'OpenDyslexic';
+    src: url('./OpenDyslexic/OpenDyslexic-Regular.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'OpenDyslexic';
+    src: url('./OpenDyslexic/OpenDyslexic-Bold.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Atkinson Hyperlegible Mono';
+    src: url('./Atkinson_Hyperlegible_Mono/AtkinsonHyperlegibleMono-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 200 800;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('./JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 100 800;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'SARDU Microgramma';
+    src: url('./Microgramma/MICROGBE.TTF') format('truetype');
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}

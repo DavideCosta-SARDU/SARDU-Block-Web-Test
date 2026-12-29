@@ -1,0 +1,31 @@
+ITALIANO
+
+Icone e strumenti grafici originali per display LCD e OLED di SARDU-Block
+Copyright (c) 2026 Davide Costa <davide@sardu.pro>.
+Tutti i diritti riservati.
+
+Le icone sono di proprietà di Davide Costa. È vietato riutilizzarle al di
+fuori di SARDU-Block. Il divieto si applica ai sorgenti SVG, agli array bitmap,
+alle anteprime e alle altre rappresentazioni delle medesime immagini.
+
+Il presente avviso comprende i set originali LCD1602, OLED, Automotive e
+strumenti Automotive, quadranti, lancette, cifre e calendari forniti per SARDU-Block.
+Non si applica ai loghi ufficiali
+di terzi o ad altre opere con licenza indipendente, che conservano i propri
+diritti d'autore e le rispettive condizioni.
+
+ENGLISH
+
+Original SARDU-Block LCD and OLED icons and graphical instruments
+Copyright (c) 2026 Davide Costa <davide@sardu.pro>.
+All rights reserved.
+
+The icons are owned by Davide Costa. Reuse outside SARDU-Block is prohibited.
+This restriction applies to SVG sources, bitmap arrays, previews and other
+representations of the same images.
+
+This notice covers the original LCD1602, OLED, Automotive and Automotive
+instrument sets, clock faces, hands, digits and calendars supplied for SARDU-Block.
+It does not apply to official
+third-party logos or other independently licensed works, which retain their
+own copyrights and respective terms.

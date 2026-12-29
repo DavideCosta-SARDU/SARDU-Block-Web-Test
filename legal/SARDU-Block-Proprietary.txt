@@ -1,0 +1,105 @@
+ITALIANO
+
+Codice originale di SARDU-Block
+Copyright (c) 2026 Davide Costa <davide@sardu.pro>.
+Tutti i diritti riservati.
+
+Gratuito soltanto per uso personale privato. Ogni altro uso richiede
+l'autorizzazione scritta del titolare della licenza, Davide Costa.
+
+Le estensioni originali di SARDU-Block seguono la stessa licenza di SARDU-Block.
+È vietato utilizzarle con altri programmi.
+
+REVERSE ENGINEERING E RIUSO
+
+Fuori dall'uso autorizzato dalla presente licenza, e salvo quanto consentito
+da norme inderogabili, è vietato senza il previo consenso scritto di Davide
+Costa effettuare il reverse engineering, decompilare o disassemblare le parti
+proprietarie di SARDU-Block o tentare altrimenti di ricavarne il codice sorgente.
+È inoltre vietato estrarre, riprodurre, modificare, riutilizzare, distribuire o
+incorporare in altri programmi tali parti proprietarie, anche se utilizzate
+solo in parte.
+
+Restano salvi i diritti inderogabili previsti dalla legge applicabile, inclusi,
+quando ne ricorrono i presupposti, la copia di riserva necessaria, l'osservazione,
+lo studio o la prova del funzionamento del programma durante operazioni
+autorizzate e la decompilazione indispensabile per l'interoperabilità con un
+programma creato autonomamente (artt. 64-ter e 64-quater della legge italiana
+22 aprile 1941, n. 633).
+
+ESCLUSIONE DELLE GARANZIE E LIMITAZIONE DELLA RESPONSABILITÀ
+
+SARDU-Block è fornito nello stato in cui si trova («AS IS»), nella misura
+consentita dalla legge applicabile, senza garanzie di alcun genere, espresse
+o implicite, incluse quelle di idoneità a uno scopo particolare, compatibilità,
+affidabilità, continuità del funzionamento e assenza di errori.
+
+Nei limiti consentiti dalla legge, il titolare della licenza non risponde dei
+danni diretti o indiretti derivanti dall'uso, dall'impossibilità di usare il
+software o dall'esecuzione di programmi generati con esso, compresi danni a
+computer, schede elettroniche, robot, periferiche, sensori, attuatori e altri
+bieni dell'utente, nonché perdita, alterazione o distruzione di dati e programmi.
+Resta a carico dell'utente la verifica della compatibilità dei dispositivi,
+dei collegamenti, delle alimentazioni e dei programmi prima dell'esecuzione.
+
+Restano ferme le responsabilità per dolo o colpa grave, gli obblighi derivanti
+da norme inderogabili e i diritti dei consumatori previsti dalla legge.
+
+Questo avviso si applica soltanto al codice originale di SARDU-Block. Non limita
+i diritti concessi dalle licenze di Scratch, dei componenti di terzi, dei font,
+delle immagini, dei firmware, delle librerie o dei moduli aperti con licenza
+indipendente. Restano validi i rispettivi diritti d'autore, avvisi di licenza
+e permessi applicabili. Consultare LICENSING.md e gli avvisi di ciascun componente.
+
+ENGLISH
+
+SARDU-Block original code
+Copyright (c) 2026 Davide Costa <davide@sardu.pro>.
+All rights reserved.
+
+Free of charge solely for private personal use. Any other use requires
+written authorization from the license holder, Davide Costa.
+
+Original SARDU-Block extensions follow the same license as SARDU-Block.
+Using them with other programs is prohibited.
+
+REVERSE ENGINEERING AND REUSE
+
+Outside the use authorized by this license, and except as permitted by
+mandatory law, you may not, without Davide Costa's prior written consent,
+reverse engineer, decompile, disassemble or otherwise attempt to derive the
+source code of SARDU-Block's proprietary parts. You may also not extract,
+reproduce, modify, reuse, distribute or incorporate those proprietary parts
+into other programs, in whole or in part.
+
+Mandatory rights under applicable law remain unaffected. Where the applicable
+conditions are met, these include making a necessary backup copy, observing,
+studying or testing the program's operation while performing authorized acts,
+and decompiling it where indispensable for interoperability with an independently
+created program (Articles 64-ter and 64-quater of Italian Law No. 633 of
+22 April 1941).
+
+DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY
+
+SARDU-Block is provided "AS IS", to the extent permitted by applicable law,
+without warranties of any kind, express or implied, including warranties of
+fitness for a particular purpose, compatibility, reliability, uninterrupted
+operation and freedom from errors.
+
+To the extent permitted by law, the license holder shall not be liable for
+direct or indirect damage arising from use of or inability to use the software,
+or execution of programs generated with it, including damage to computers,
+electronic boards, robots, peripherals, sensors, actuators and other user
+property, as well as loss, alteration or destruction of data and programs.
+The user is responsible for verifying device compatibility, connections,
+power supplies and programs before execution.
+
+Liability for wilful misconduct or gross negligence, obligations arising from
+mandatory law and statutory consumer rights remain unaffected.
+
+This notice applies only to original SARDU-Block code. It does not restrict
+rights granted by the licenses of Scratch, third-party components, fonts,
+artwork, firmware, libraries or independently licensed open modules. Their
+copyrights, license notices and applicable permissions remain in force.
+See LICENSING.md and the notices accompanying each component.
+

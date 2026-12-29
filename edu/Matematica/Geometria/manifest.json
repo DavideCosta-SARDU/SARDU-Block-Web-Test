@@ -1,0 +1,7 @@
+{
+    "versione": 1,
+    "id": "sarduBlockGeometry",
+    "serviceKey": "geometry",
+    "order": 30,
+    "catalogOrder": 30
+}
