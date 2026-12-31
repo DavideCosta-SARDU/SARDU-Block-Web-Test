@@ -3,5 +3,9 @@
     "id": "sarduBlockRobotPath",
     "serviceKey": "robotPath",
     "order": 20,
-    "catalogOrder": 20
+    "catalogOrder": 20,
+    "title": {"id": "gui.robotPath.title", "defaultMessage": "Percorsi del robot"},
+    "description": {"id": "gui.extension.robotPath.description", "defaultMessage": "Programma il robot con i blocchi e guidalo fino al premio."},
+    "manufacturer": "Davide Costa",
+    "icon": "icon.png"
 }

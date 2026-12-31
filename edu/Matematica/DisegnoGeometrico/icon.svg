@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 128">
+  <defs>
+    <pattern id="mm" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M4 0H0V4" fill="none" stroke="#dbe7ef" stroke-width=".45"/></pattern>
+    <pattern id="cm" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#a8bfd1" stroke-width=".8"/></pattern>
+  </defs>
+  <rect width="208" height="128" fill="#fff"/>
+  <rect width="208" height="128" fill="url(#mm)"/>
+  <rect width="208" height="128" fill="url(#cm)"/>
+  <path d="M40 24H140V84H40Z" fill="none" stroke="#003366" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="40" cy="24" r="4" fill="#003366"/><circle cx="140" cy="24" r="4" fill="#003366"/>
+  <circle cx="140" cy="84" r="4" fill="#003366"/><circle cx="40" cy="84" r="4" fill="#003366"/>
+  <path d="M140 84l28 28" stroke="#23699c" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 5"/>
+</svg>

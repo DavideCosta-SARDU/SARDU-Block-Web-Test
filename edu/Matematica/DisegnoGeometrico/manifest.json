@@ -4,5 +4,9 @@
     "serviceKey": "geometricDrawing",
     "order": 31,
     "catalogOrder": 31,
+    "title": {"id": "gui.extension.geometricDrawing.name", "defaultMessage": "Disegno geometrico"},
+    "description": {"id": "gui.extension.geometricDrawing.description", "defaultMessage": "Disegna figure sulla carta millimetrata e calcola le loro misure."},
+    "manufacturer": "Davide Costa",
+    "icon": "icon.svg",
     "requiresExtensions": ["pen"]
 }

@@ -3,5 +3,9 @@
     "id": "sarduBlockCaesar",
     "serviceKey": "caesar",
     "order": 10,
-    "catalogOrder": 10
+    "catalogOrder": 10,
+    "title": {"id": "gui.extension.caesar.name", "defaultMessage": "Il cifrario di Cesare"},
+    "description": {"id": "gui.extension.caesar.description", "defaultMessage": "Cifra e decifra messaggi segreti."},
+    "manufacturer": "Davide Costa",
+    "icon": "icon.png"
 }
