@@ -1,7 +1,7 @@
 /* Font files are distributed unmodified with each family's original OFL.txt. */
 @font-face {
     font-family: 'Liberation Sans';
-    src: url('./Liberation_Sans/LiberationSans-Regular.woff') format('woff'),
+    src: url('./Liberation_Sans/LiberationSans-Regular.woff2') format('woff2'),
         url('./Liberation_Sans/LiberationSans-Regular.ttf') format('truetype');
     font-style: normal;
     font-weight: 400;
@@ -9,7 +9,7 @@
 }
 @font-face {
     font-family: 'Liberation Sans';
-    src: url('./Liberation_Sans/LiberationSans-Bold.woff') format('woff'),
+    src: url('./Liberation_Sans/LiberationSans-Bold.woff2') format('woff2'),
         url('./Liberation_Sans/LiberationSans-Bold.ttf') format('truetype');
     font-style: normal;
     font-weight: 700;

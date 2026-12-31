@@ -270,14 +270,17 @@
 
         async initialize () {
             const assets = new URL('media-pipe-assets/', root);
-            const vision = await import(new URL('vision_bundle.mjs', assets).href);
+            const {default: asset} = await import(new URL('asset-map.mjs', assets).href);
+            const vision = await import(asset('vision_bundle.mjs'));
             const files = await vision.FilesetResolver.forVisionTasks(assets.href.slice(0, -1));
+            files.wasmLoaderPath = asset(files.wasmLoaderPath.split('/').pop());
+            files.wasmBinaryPath = asset(files.wasmBinaryPath.split('/').pop());
             const Face = vision.FaceLandmarker;
             this.topology = {mesh: Face.FACE_LANDMARKS_TESSELATION, features: [
                 ...Face.FACE_LANDMARKS_FACE_OVAL, ...Face.FACE_LANDMARKS_LEFT_EYE, ...Face.FACE_LANDMARKS_RIGHT_EYE,
                 ...Face.FACE_LANDMARKS_LEFT_EYEBROW, ...Face.FACE_LANDMARKS_RIGHT_EYEBROW, ...Face.FACE_LANDMARKS_LIPS
             ]};
-            return Face.createFromOptions(files, {baseOptions: {modelAssetPath: new URL(Scratch.faceSensingModel, assets).href},
+            return Face.createFromOptions(files, {baseOptions: {modelAssetPath: asset(Scratch.faceSensingModel)},
                 runningMode: 'VIDEO', numFaces: 5, outputFaceBlendshapes: true});
         }
 
@@ -425,8 +428,9 @@
 
         async initializeCounter () {
             const assets = new URL('face-sensing-assets/', root);
-            await import(new URL('face_detection.js', assets).href);
-            const detector = new window.FaceDetection({locateFile: filename => new URL(filename, assets).href});
+            const {default: asset} = await import(new URL('asset-map.mjs', assets).href);
+            await import(asset('face_detection.js'));
+            const detector = new window.FaceDetection({locateFile: asset});
             detector.setOptions({model: 'full', minDetectionConfidence: 0.5});
             detector.onResults(result => { this.pendingCount = result.detections?.length || 0; });
             await detector.initialize();
