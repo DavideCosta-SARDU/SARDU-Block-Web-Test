@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkGUI=self.webpackChunkGUI||[]).push([[5106],{85106:I=>{I.exports=JSON.parse('[{"data":"BDgw+PiIBGxwjIyIBGBwhISIBDBYjISIBBzI+ISIBAT4mISIAGWCjACIBDmEhPhw","offsets":[0,6,12,18,24,30,36,42,48],"stride":5,"height":8}]')}}]);
