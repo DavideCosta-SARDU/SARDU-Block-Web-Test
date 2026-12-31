@@ -1,0 +1,3 @@
+X11 misc-fixed fonts (4x6 ... 10x20)
+Public domain ("Public domain font. Share and enjoy." - X11 misc-fixed, Markus Kuhn et al.)
+I file sorgente riportano: "Public domain font. Share and enjoy."
